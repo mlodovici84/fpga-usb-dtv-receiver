@@ -80,7 +80,7 @@ python -m pip install -r requirements.txt
 python captura.py --list
 ```
 
-For the graphical interface, run `python interface.py` or double-click `Abrir_Interface.bat`. The interface uses Portuguese labels.
+For the graphical interface, run `python interface.py` or double-click `Abrir_Interface.bat`.
 
 For a five-second command-line capture, replace `FT2232HLA` with the channel A serial number reported above. Choose a new output filename for each run.
 
@@ -88,7 +88,7 @@ For a five-second command-line capture, replace `FT2232HLA` with the channel A s
 python captura.py --serial FT2232HLA --seconds 5 --output sample.bin --rs --cc
 ```
 
-Add `--uart-port COM5` with the appropriate port to record FIFO telemetry. The flags `--rs` and `--cc` enable live packet checks. The binary file preserves the raw bytes.
+Add `--uart-port COM6` with the appropriate port to record FIFO telemetry. The flags `--rs` and `--cc` enable live packet checks. The binary file preserves the raw bytes.
 
 ## Source files
 
