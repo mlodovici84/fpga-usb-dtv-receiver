@@ -1,0 +1,308 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="1152" viewBox="0 0 1120 1152" role="img" aria-labelledby="title desc"><title id="title">Tang Nano 9K receiver pinout</title><desc id="desc">Component side, USB-C at the top. The FT2232HL and UART are on the left, the tuner is on the right. Labels show FPGA package pins.</desc>
+<rect x="0" y="0" width="1120" height="1152" rx="0" fill="#FFFFFF"/>
+<text x="36" y="54" font-family="Arial, sans-serif" font-size="36" font-weight="700" text-anchor="start" fill="#132f48">Tang Nano 9K  /  Receiver pinout</text>
+<text x="1084" y="53" font-family="Arial, sans-serif" font-size="24" font-weight="700" text-anchor="end" fill="#00665C">V54 RAW</text>
+<text x="37" y="91" font-family="Arial, sans-serif" font-size="21" font-weight="500" text-anchor="start" fill="#506678">Component side up   ·   USB-C at the top   ·   Numbers identify FPGA package pins</text>
+<rect x="36" y="113" width="1048" height="2" rx="0" fill="#132f48"/>
+<text x="36" y="153" font-family="Arial, sans-serif" font-size="22" font-weight="700" text-anchor="start" fill="#1553A1">FT2232HL  /  UART</text>
+<text x="420" y="153" font-family="Arial, sans-serif" font-size="16" font-weight="700" text-anchor="end" fill="#506678">PIN</text>
+<text x="700" y="153" font-family="Arial, sans-serif" font-size="16" font-weight="700" text-anchor="start" fill="#506678">PIN</text>
+<text x="1084" y="153" font-family="Arial, sans-serif" font-size="22" font-weight="700" text-anchor="end" fill="#00665C">TUNER / DEMODULATOR</text>
+<rect x="454" y="154" width="212" height="824" rx="16" fill="#132f48"/>
+<rect x="510" y="133" width="100" height="54" rx="7" fill="#b9c9d3"/>
+<rect x="519" y="141" width="82" height="10" rx="4" fill="#132f48"/>
+<text x="560" y="177" font-family="Arial, sans-serif" font-size="17" font-weight="700" text-anchor="middle" fill="#132f48">USB-C</text>
+<text x="560" y="243" font-family="Arial, sans-serif" font-size="19" font-weight="700" text-anchor="middle" fill="white">TANG NANO</text>
+<text x="560" y="289" font-family="Arial, sans-serif" font-size="42" font-weight="700" text-anchor="middle" fill="white">9K</text>
+<rect x="496" y="315" width="24" height="26" rx="3" fill="#B7C9D3"/>
+<circle cx="508" cy="328" r="8" fill="#546A82"/>
+<rect x="600" y="315" width="24" height="26" rx="3" fill="#B7C9D3"/>
+<circle cx="612" cy="328" r="8" fill="#546A82"/>
+<rect x="500" y="411" width="120" height="120" rx="7" fill="#061B2D"/>
+<circle cx="512" cy="423" r="3" fill="#afc1d3"/>
+<text x="560" y="463" font-family="Arial, sans-serif" font-size="20" font-weight="700" text-anchor="middle" fill="white">GW1NR</text>
+<text x="560" y="490" font-family="Arial, sans-serif" font-size="20" font-weight="700" text-anchor="middle" fill="white">9C</text>
+<rect x="504" y="568" width="12" height="22" rx="2" fill="#F3BE65"/>
+<rect x="524" y="568" width="12" height="22" rx="2" fill="#F3BE65"/>
+<rect x="544" y="568" width="12" height="22" rx="2" fill="#F3BE65"/>
+<rect x="564" y="568" width="12" height="22" rx="2" fill="#F3BE65"/>
+<rect x="584" y="568" width="12" height="22" rx="2" fill="#F3BE65"/>
+<rect x="604" y="568" width="12" height="22" rx="2" fill="#F3BE65"/>
+<text x="560" y="619" font-family="Arial, sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#CDDBE6">LED 0–5</text>
+<rect x="514" y="690" width="92" height="48" rx="4" fill="#061B2D"/>
+<text x="560" y="720" font-family="Arial, sans-serif" font-size="17" font-weight="700" text-anchor="middle" fill="white">27 MHz</text>
+<rect x="488" y="930" width="144" height="57" rx="5" fill="#b9c9d3"/>
+<text x="560" y="958" font-family="Arial, sans-serif" font-size="17" font-weight="700" text-anchor="middle" fill="#132f48">HDMI</text>
+<rect x="503" y="969" width="114" height="10" rx="2" fill="#132f48"/>
+<rect x="36" y="176" width="400" height="28" rx="5" fill="#E8F1FC"/>
+<rect x="431" y="189" width="46" height="2" rx="0" fill="#1553A1"/>
+<circle cx="477" cy="190" r="9" fill="#F5D396"/>
+<circle cx="477" cy="190" r="4" fill="#142D44"/>
+<text x="405" y="197" font-family="Arial, sans-serif" font-size="19" font-weight="700" text-anchor="middle" fill="#1553A1">38</text>
+<text x="50" y="197" font-family="Arial, sans-serif" font-size="17" font-weight="500" text-anchor="start" fill="#1553A1">RA1   ·   33 Ω</text>
+<text x="358" y="197" font-family="Arial, sans-serif" font-size="19" font-weight="700" text-anchor="end" fill="#1553A1">FT_D0  ←</text>
+<rect x="36" y="208" width="400" height="28" rx="5" fill="#E8F1FC"/>
+<rect x="431" y="221" width="46" height="2" rx="0" fill="#1553A1"/>
+<circle cx="477" cy="222" r="9" fill="#F5D396"/>
+<circle cx="477" cy="222" r="4" fill="#142D44"/>
+<text x="405" y="229" font-family="Arial, sans-serif" font-size="19" font-weight="700" text-anchor="middle" fill="#1553A1">37</text>
+<text x="50" y="229" font-family="Arial, sans-serif" font-size="17" font-weight="500" text-anchor="start" fill="#1553A1">RA2   ·   33 Ω</text>
+<text x="358" y="229" font-family="Arial, sans-serif" font-size="19" font-weight="700" text-anchor="end" fill="#1553A1">FT_D1  ←</text>
+<rect x="36" y="240" width="400" height="28" rx="5" fill="#E8F1FC"/>
+<rect x="431" y="253" width="46" height="2" rx="0" fill="#1553A1"/>
+<circle cx="477" cy="254" r="9" fill="#F5D396"/>
+<circle cx="477" cy="254" r="4" fill="#142D44"/>
+<text x="405" y="261" font-family="Arial, sans-serif" font-size="19" font-weight="700" text-anchor="middle" fill="#1553A1">36</text>
+<text x="50" y="261" font-family="Arial, sans-serif" font-size="17" font-weight="500" text-anchor="start" fill="#1553A1">RA3   ·   33 Ω</text>
+<text x="358" y="261" font-family="Arial, sans-serif" font-size="19" font-weight="700" text-anchor="end" fill="#1553A1">FT_D2  ←</text>
+<rect x="36" y="272" width="400" height="28" rx="5" fill="#E8F1FC"/>
+<rect x="431" y="285" width="46" height="2" rx="0" fill="#1553A1"/>
+<circle cx="477" cy="286" r="9" fill="#F5D396"/>
+<circle cx="477" cy="286" r="4" fill="#142D44"/>
+<text x="405" y="293" font-family="Arial, sans-serif" font-size="19" font-weight="700" text-anchor="middle" fill="#1553A1">39</text>
+<text x="50" y="293" font-family="Arial, sans-serif" font-size="17" font-weight="500" text-anchor="start" fill="#1553A1">RA4   ·   33 Ω</text>
+<text x="358" y="293" font-family="Arial, sans-serif" font-size="19" font-weight="700" text-anchor="end" fill="#1553A1">FT_D3  ←</text>
+<rect x="36" y="304" width="400" height="28" rx="5" fill="#E8F1FC"/>
+<rect x="431" y="317" width="46" height="2" rx="0" fill="#1553A1"/>
+<circle cx="477" cy="318" r="9" fill="#F5D396"/>
+<circle cx="477" cy="318" r="4" fill="#142D44"/>
+<text x="405" y="325" font-family="Arial, sans-serif" font-size="19" font-weight="700" text-anchor="middle" fill="#1553A1">25</text>
+<text x="50" y="325" font-family="Arial, sans-serif" font-size="17" font-weight="500" text-anchor="start" fill="#1553A1">RA5   ·   33 Ω</text>
+<text x="358" y="325" font-family="Arial, sans-serif" font-size="19" font-weight="700" text-anchor="end" fill="#1553A1">FT_D4  ←</text>
+<rect x="36" y="336" width="400" height="28" rx="5" fill="#E8F1FC"/>
+<rect x="431" y="349" width="46" height="2" rx="0" fill="#1553A1"/>
+<circle cx="477" cy="350" r="9" fill="#F5D396"/>
+<circle cx="477" cy="350" r="4" fill="#142D44"/>
+<text x="405" y="357" font-family="Arial, sans-serif" font-size="19" font-weight="700" text-anchor="middle" fill="#1553A1">26</text>
+<text x="50" y="357" font-family="Arial, sans-serif" font-size="17" font-weight="500" text-anchor="start" fill="#1553A1">RA6   ·   33 Ω</text>
+<text x="358" y="357" font-family="Arial, sans-serif" font-size="19" font-weight="700" text-anchor="end" fill="#1553A1">FT_D5  ←</text>
+<rect x="36" y="368" width="400" height="28" rx="5" fill="#E8F1FC"/>
+<rect x="431" y="381" width="46" height="2" rx="0" fill="#1553A1"/>
+<circle cx="477" cy="382" r="9" fill="#F5D396"/>
+<circle cx="477" cy="382" r="4" fill="#142D44"/>
+<text x="405" y="389" font-family="Arial, sans-serif" font-size="19" font-weight="700" text-anchor="middle" fill="#1553A1">27</text>
+<text x="50" y="389" font-family="Arial, sans-serif" font-size="17" font-weight="500" text-anchor="start" fill="#1553A1">RA7   ·   33 Ω</text>
+<text x="358" y="389" font-family="Arial, sans-serif" font-size="19" font-weight="700" text-anchor="end" fill="#1553A1">FT_D6  ←</text>
+<rect x="36" y="400" width="400" height="28" rx="5" fill="#E8F1FC"/>
+<rect x="431" y="413" width="46" height="2" rx="0" fill="#1553A1"/>
+<circle cx="477" cy="414" r="9" fill="#F5D396"/>
+<circle cx="477" cy="414" r="4" fill="#142D44"/>
+<text x="405" y="421" font-family="Arial, sans-serif" font-size="19" font-weight="700" text-anchor="middle" fill="#1553A1">28</text>
+<text x="50" y="421" font-family="Arial, sans-serif" font-size="17" font-weight="500" text-anchor="start" fill="#1553A1">RA8   ·   33 Ω</text>
+<text x="358" y="421" font-family="Arial, sans-serif" font-size="19" font-weight="700" text-anchor="end" fill="#1553A1">FT_D7  ←</text>
+<rect x="36" y="432" width="400" height="28" rx="5" fill="#E8F1FC"/>
+<rect x="431" y="445" width="46" height="2" rx="0" fill="#1553A1"/>
+<circle cx="477" cy="446" r="9" fill="#F5D396"/>
+<circle cx="477" cy="446" r="4" fill="#142D44"/>
+<text x="405" y="453" font-family="Arial, sans-serif" font-size="19" font-weight="700" text-anchor="middle" fill="#1553A1">29</text>
+<text x="50" y="453" font-family="Arial, sans-serif" font-size="17" font-weight="500" text-anchor="start" fill="#1553A1">RA10   ·   33 Ω</text>
+<text x="358" y="453" font-family="Arial, sans-serif" font-size="19" font-weight="700" text-anchor="end" fill="#1553A1">FT_TXE#  →</text>
+<rect x="431" y="477" width="46" height="2" rx="0" fill="#9EADB8"/>
+<circle cx="477" cy="478" r="9" fill="#ADC0C9"/>
+<circle cx="477" cy="478" r="4" fill="#142D44"/>
+<text x="405" y="485" font-family="Arial, sans-serif" font-size="19" font-weight="400" text-anchor="middle" fill="#6A7D8A">30</text>
+<rect x="431" y="509" width="46" height="2" rx="0" fill="#9EADB8"/>
+<circle cx="477" cy="510" r="9" fill="#ADC0C9"/>
+<circle cx="477" cy="510" r="4" fill="#142D44"/>
+<text x="405" y="517" font-family="Arial, sans-serif" font-size="19" font-weight="400" text-anchor="middle" fill="#6A7D8A">33</text>
+<rect x="431" y="541" width="46" height="2" rx="0" fill="#9EADB8"/>
+<circle cx="477" cy="542" r="9" fill="#ADC0C9"/>
+<circle cx="477" cy="542" r="4" fill="#142D44"/>
+<text x="405" y="549" font-family="Arial, sans-serif" font-size="19" font-weight="400" text-anchor="middle" fill="#6A7D8A">34</text>
+<rect x="36" y="560" width="400" height="28" rx="5" fill="#E8F1FC"/>
+<rect x="431" y="573" width="46" height="2" rx="0" fill="#1553A1"/>
+<circle cx="477" cy="574" r="9" fill="#F5D396"/>
+<circle cx="477" cy="574" r="4" fill="#142D44"/>
+<text x="405" y="581" font-family="Arial, sans-serif" font-size="19" font-weight="700" text-anchor="middle" fill="#1553A1">40</text>
+<text x="50" y="581" font-family="Arial, sans-serif" font-size="17" font-weight="500" text-anchor="start" fill="#1553A1">RA11   ·   33 Ω</text>
+<text x="358" y="581" font-family="Arial, sans-serif" font-size="19" font-weight="700" text-anchor="end" fill="#1553A1">FT_WR#  ←</text>
+<rect x="36" y="592" width="400" height="28" rx="5" fill="#E8F1FC"/>
+<rect x="431" y="605" width="46" height="2" rx="0" fill="#1553A1"/>
+<circle cx="477" cy="606" r="9" fill="#F5D396"/>
+<circle cx="477" cy="606" r="4" fill="#142D44"/>
+<text x="405" y="613" font-family="Arial, sans-serif" font-size="19" font-weight="700" text-anchor="middle" fill="#1553A1">35</text>
+<text x="50" y="613" font-family="Arial, sans-serif" font-size="17" font-weight="500" text-anchor="start" fill="#1553A1">RA9   ·   33 Ω</text>
+<text x="358" y="613" font-family="Arial, sans-serif" font-size="19" font-weight="700" text-anchor="end" fill="#1553A1">FT_CLK  →</text>
+<rect x="36" y="624" width="400" height="28" rx="5" fill="#FDEDDC"/>
+<rect x="431" y="637" width="46" height="2" rx="0" fill="#A24A09"/>
+<circle cx="477" cy="638" r="9" fill="#F5D396"/>
+<circle cx="477" cy="638" r="4" fill="#142D44"/>
+<text x="405" y="645" font-family="Arial, sans-serif" font-size="19" font-weight="700" text-anchor="middle" fill="#A24A09">41</text>
+<text x="50" y="645" font-family="Arial, sans-serif" font-size="17" font-weight="500" text-anchor="start" fill="#A24A09">FT232 RXD</text>
+<text x="358" y="645" font-family="Arial, sans-serif" font-size="19" font-weight="700" text-anchor="end" fill="#A24A09">UART_TX  ←</text>
+<rect x="431" y="669" width="46" height="2" rx="0" fill="#9EADB8"/>
+<circle cx="477" cy="670" r="9" fill="#ADC0C9"/>
+<circle cx="477" cy="670" r="4" fill="#142D44"/>
+<text x="405" y="677" font-family="Arial, sans-serif" font-size="19" font-weight="400" text-anchor="middle" fill="#6A7D8A">42</text>
+<rect x="431" y="701" width="46" height="2" rx="0" fill="#9EADB8"/>
+<circle cx="477" cy="702" r="9" fill="#ADC0C9"/>
+<circle cx="477" cy="702" r="4" fill="#142D44"/>
+<text x="405" y="709" font-family="Arial, sans-serif" font-size="19" font-weight="400" text-anchor="middle" fill="#6A7D8A">51</text>
+<rect x="431" y="733" width="46" height="2" rx="0" fill="#9EADB8"/>
+<circle cx="477" cy="734" r="9" fill="#ADC0C9"/>
+<circle cx="477" cy="734" r="4" fill="#142D44"/>
+<text x="405" y="741" font-family="Arial, sans-serif" font-size="19" font-weight="400" text-anchor="middle" fill="#6A7D8A">53</text>
+<rect x="431" y="765" width="46" height="2" rx="0" fill="#9EADB8"/>
+<circle cx="477" cy="766" r="9" fill="#ADC0C9"/>
+<circle cx="477" cy="766" r="4" fill="#142D44"/>
+<text x="405" y="773" font-family="Arial, sans-serif" font-size="19" font-weight="400" text-anchor="middle" fill="#6A7D8A">54</text>
+<rect x="431" y="797" width="46" height="2" rx="0" fill="#9EADB8"/>
+<circle cx="477" cy="798" r="9" fill="#ADC0C9"/>
+<circle cx="477" cy="798" r="4" fill="#142D44"/>
+<text x="405" y="805" font-family="Arial, sans-serif" font-size="19" font-weight="400" text-anchor="middle" fill="#6A7D8A">55</text>
+<rect x="431" y="829" width="46" height="2" rx="0" fill="#9EADB8"/>
+<circle cx="477" cy="830" r="9" fill="#ADC0C9"/>
+<circle cx="477" cy="830" r="4" fill="#142D44"/>
+<text x="405" y="837" font-family="Arial, sans-serif" font-size="19" font-weight="400" text-anchor="middle" fill="#6A7D8A">56</text>
+<rect x="431" y="861" width="46" height="2" rx="0" fill="#9EADB8"/>
+<circle cx="477" cy="862" r="9" fill="#ADC0C9"/>
+<circle cx="477" cy="862" r="4" fill="#142D44"/>
+<text x="405" y="869" font-family="Arial, sans-serif" font-size="19" font-weight="400" text-anchor="middle" fill="#6A7D8A">57</text>
+<rect x="431" y="893" width="46" height="2" rx="0" fill="#9EADB8"/>
+<circle cx="477" cy="894" r="9" fill="#ADC0C9"/>
+<circle cx="477" cy="894" r="4" fill="#142D44"/>
+<text x="405" y="901" font-family="Arial, sans-serif" font-size="19" font-weight="400" text-anchor="middle" fill="#6A7D8A">68</text>
+<rect x="431" y="925" width="46" height="2" rx="0" fill="#9EADB8"/>
+<circle cx="477" cy="926" r="9" fill="#ADC0C9"/>
+<circle cx="477" cy="926" r="4" fill="#142D44"/>
+<text x="405" y="933" font-family="Arial, sans-serif" font-size="19" font-weight="400" text-anchor="middle" fill="#6A7D8A">69</text>
+<rect x="684" y="176" width="400" height="28" rx="5" fill="#E1F4EE"/>
+<rect x="643" y="189" width="46" height="2" rx="0" fill="#00665C"/>
+<circle cx="643" cy="190" r="9" fill="#F5D396"/>
+<circle cx="643" cy="190" r="4" fill="#142D44"/>
+<text x="715" y="197" font-family="Arial, sans-serif" font-size="19" font-weight="700" text-anchor="middle" fill="#00665C">63</text>
+<text x="764" y="197" font-family="Arial, sans-serif" font-size="19" font-weight="700" text-anchor="start" fill="#00665C">←  TS_CLK</text>
+<text x="1069" y="197" font-family="Arial, sans-serif" font-size="17" font-weight="500" text-anchor="end" fill="#00665C">RB9   ·   560 Ω</text>
+<rect x="643" y="221" width="46" height="2" rx="0" fill="#9EADB8"/>
+<circle cx="643" cy="222" r="9" fill="#ADC0C9"/>
+<circle cx="643" cy="222" r="4" fill="#142D44"/>
+<text x="715" y="229" font-family="Arial, sans-serif" font-size="19" font-weight="400" text-anchor="middle" fill="#6A7D8A">86</text>
+<rect x="643" y="253" width="46" height="2" rx="0" fill="#9EADB8"/>
+<circle cx="643" cy="254" r="9" fill="#ADC0C9"/>
+<circle cx="643" cy="254" r="4" fill="#142D44"/>
+<text x="715" y="261" font-family="Arial, sans-serif" font-size="19" font-weight="400" text-anchor="middle" fill="#6A7D8A">85</text>
+<rect x="643" y="285" width="46" height="2" rx="0" fill="#9EADB8"/>
+<circle cx="643" cy="286" r="9" fill="#ADC0C9"/>
+<circle cx="643" cy="286" r="4" fill="#142D44"/>
+<text x="715" y="293" font-family="Arial, sans-serif" font-size="19" font-weight="400" text-anchor="middle" fill="#6A7D8A">84</text>
+<rect x="643" y="317" width="46" height="2" rx="0" fill="#9EADB8"/>
+<circle cx="643" cy="318" r="9" fill="#ADC0C9"/>
+<circle cx="643" cy="318" r="4" fill="#142D44"/>
+<text x="715" y="325" font-family="Arial, sans-serif" font-size="19" font-weight="400" text-anchor="middle" fill="#6A7D8A">83</text>
+<rect x="643" y="349" width="46" height="2" rx="0" fill="#9EADB8"/>
+<circle cx="643" cy="350" r="9" fill="#ADC0C9"/>
+<circle cx="643" cy="350" r="4" fill="#142D44"/>
+<text x="715" y="357" font-family="Arial, sans-serif" font-size="19" font-weight="400" text-anchor="middle" fill="#6A7D8A">82</text>
+<rect x="643" y="381" width="46" height="2" rx="0" fill="#9EADB8"/>
+<circle cx="643" cy="382" r="9" fill="#ADC0C9"/>
+<circle cx="643" cy="382" r="4" fill="#142D44"/>
+<text x="715" y="389" font-family="Arial, sans-serif" font-size="19" font-weight="400" text-anchor="middle" fill="#6A7D8A">81</text>
+<rect x="643" y="413" width="46" height="2" rx="0" fill="#9EADB8"/>
+<circle cx="643" cy="414" r="9" fill="#ADC0C9"/>
+<circle cx="643" cy="414" r="4" fill="#142D44"/>
+<text x="715" y="421" font-family="Arial, sans-serif" font-size="19" font-weight="400" text-anchor="middle" fill="#6A7D8A">80</text>
+<rect x="643" y="445" width="46" height="2" rx="0" fill="#9EADB8"/>
+<circle cx="643" cy="446" r="9" fill="#ADC0C9"/>
+<circle cx="643" cy="446" r="4" fill="#142D44"/>
+<text x="715" y="453" font-family="Arial, sans-serif" font-size="19" font-weight="400" text-anchor="middle" fill="#6A7D8A">79</text>
+<rect x="684" y="464" width="400" height="28" rx="5" fill="#E1F4EE"/>
+<rect x="643" y="477" width="46" height="2" rx="0" fill="#00665C"/>
+<circle cx="643" cy="478" r="9" fill="#F5D396"/>
+<circle cx="643" cy="478" r="4" fill="#142D44"/>
+<text x="715" y="485" font-family="Arial, sans-serif" font-size="19" font-weight="700" text-anchor="middle" fill="#00665C">77</text>
+<text x="764" y="485" font-family="Arial, sans-serif" font-size="19" font-weight="700" text-anchor="start" fill="#00665C">←  TS_D7</text>
+<text x="1069" y="485" font-family="Arial, sans-serif" font-size="17" font-weight="500" text-anchor="end" fill="#00665C">RB8   ·   560 Ω</text>
+<rect x="684" y="496" width="400" height="28" rx="5" fill="#E1F4EE"/>
+<rect x="643" y="509" width="46" height="2" rx="0" fill="#00665C"/>
+<circle cx="643" cy="510" r="9" fill="#F5D396"/>
+<circle cx="643" cy="510" r="4" fill="#142D44"/>
+<text x="715" y="517" font-family="Arial, sans-serif" font-size="19" font-weight="700" text-anchor="middle" fill="#00665C">76</text>
+<text x="764" y="517" font-family="Arial, sans-serif" font-size="19" font-weight="700" text-anchor="start" fill="#00665C">←  TS_D6</text>
+<text x="1069" y="517" font-family="Arial, sans-serif" font-size="17" font-weight="500" text-anchor="end" fill="#00665C">RB7   ·   560 Ω</text>
+<rect x="684" y="528" width="400" height="28" rx="5" fill="#E1F4EE"/>
+<rect x="643" y="541" width="46" height="2" rx="0" fill="#00665C"/>
+<circle cx="643" cy="542" r="9" fill="#F5D396"/>
+<circle cx="643" cy="542" r="4" fill="#142D44"/>
+<text x="715" y="549" font-family="Arial, sans-serif" font-size="19" font-weight="700" text-anchor="middle" fill="#00665C">75</text>
+<text x="764" y="549" font-family="Arial, sans-serif" font-size="19" font-weight="700" text-anchor="start" fill="#00665C">←  TS_D5</text>
+<text x="1069" y="549" font-family="Arial, sans-serif" font-size="17" font-weight="500" text-anchor="end" fill="#00665C">RB6   ·   560 Ω</text>
+<rect x="684" y="560" width="400" height="28" rx="5" fill="#E1F4EE"/>
+<rect x="643" y="573" width="46" height="2" rx="0" fill="#00665C"/>
+<circle cx="643" cy="574" r="9" fill="#F5D396"/>
+<circle cx="643" cy="574" r="4" fill="#142D44"/>
+<text x="715" y="581" font-family="Arial, sans-serif" font-size="19" font-weight="700" text-anchor="middle" fill="#00665C">74</text>
+<text x="764" y="581" font-family="Arial, sans-serif" font-size="19" font-weight="700" text-anchor="start" fill="#00665C">←  TS_D4</text>
+<text x="1069" y="581" font-family="Arial, sans-serif" font-size="17" font-weight="500" text-anchor="end" fill="#00665C">RB5   ·   560 Ω</text>
+<rect x="684" y="592" width="400" height="28" rx="5" fill="#E1F4EE"/>
+<rect x="643" y="605" width="46" height="2" rx="0" fill="#00665C"/>
+<circle cx="643" cy="606" r="9" fill="#F5D396"/>
+<circle cx="643" cy="606" r="4" fill="#142D44"/>
+<text x="715" y="613" font-family="Arial, sans-serif" font-size="19" font-weight="700" text-anchor="middle" fill="#00665C">73</text>
+<text x="764" y="613" font-family="Arial, sans-serif" font-size="19" font-weight="700" text-anchor="start" fill="#00665C">←  TS_D3</text>
+<text x="1069" y="613" font-family="Arial, sans-serif" font-size="17" font-weight="500" text-anchor="end" fill="#00665C">RB4   ·   560 Ω</text>
+<rect x="684" y="624" width="400" height="28" rx="5" fill="#E1F4EE"/>
+<rect x="643" y="637" width="46" height="2" rx="0" fill="#00665C"/>
+<circle cx="643" cy="638" r="9" fill="#F5D396"/>
+<circle cx="643" cy="638" r="4" fill="#142D44"/>
+<text x="715" y="645" font-family="Arial, sans-serif" font-size="19" font-weight="700" text-anchor="middle" fill="#00665C">72</text>
+<text x="764" y="645" font-family="Arial, sans-serif" font-size="19" font-weight="700" text-anchor="start" fill="#00665C">←  TS_D2</text>
+<text x="1069" y="645" font-family="Arial, sans-serif" font-size="17" font-weight="500" text-anchor="end" fill="#00665C">RB3   ·   560 Ω</text>
+<rect x="684" y="656" width="400" height="28" rx="5" fill="#E1F4EE"/>
+<rect x="643" y="669" width="46" height="2" rx="0" fill="#00665C"/>
+<circle cx="643" cy="670" r="9" fill="#F5D396"/>
+<circle cx="643" cy="670" r="4" fill="#142D44"/>
+<text x="715" y="677" font-family="Arial, sans-serif" font-size="19" font-weight="700" text-anchor="middle" fill="#00665C">71</text>
+<text x="764" y="677" font-family="Arial, sans-serif" font-size="19" font-weight="700" text-anchor="start" fill="#00665C">←  TS_D1</text>
+<text x="1069" y="677" font-family="Arial, sans-serif" font-size="17" font-weight="500" text-anchor="end" fill="#00665C">RB2   ·   560 Ω</text>
+<rect x="684" y="688" width="400" height="28" rx="5" fill="#E1F4EE"/>
+<rect x="643" y="701" width="46" height="2" rx="0" fill="#00665C"/>
+<circle cx="643" cy="702" r="9" fill="#F5D396"/>
+<circle cx="643" cy="702" r="4" fill="#142D44"/>
+<text x="715" y="709" font-family="Arial, sans-serif" font-size="19" font-weight="700" text-anchor="middle" fill="#00665C">70</text>
+<text x="764" y="709" font-family="Arial, sans-serif" font-size="19" font-weight="700" text-anchor="start" fill="#00665C">←  TS_D0</text>
+<text x="1069" y="709" font-family="Arial, sans-serif" font-size="17" font-weight="500" text-anchor="end" fill="#00665C">RB1   ·   560 Ω</text>
+<rect x="643" y="733" width="46" height="2" rx="0" fill="#9EADB8"/>
+<circle cx="643" cy="734" r="9" fill="#ADC0C9"/>
+<circle cx="643" cy="734" r="4" fill="#142D44"/>
+<text x="715" y="741" font-family="Arial, sans-serif" font-size="17" font-weight="700" text-anchor="middle" fill="#132f48">5V</text>
+<rect x="684" y="752" width="400" height="28" rx="5" fill="#E1F4EE"/>
+<rect x="643" y="765" width="46" height="2" rx="0" fill="#00665C"/>
+<circle cx="643" cy="766" r="9" fill="#F5D396"/>
+<circle cx="643" cy="766" r="4" fill="#142D44"/>
+<text x="715" y="773" font-family="Arial, sans-serif" font-size="19" font-weight="700" text-anchor="middle" fill="#00665C">48</text>
+<text x="764" y="773" font-family="Arial, sans-serif" font-size="19" font-weight="700" text-anchor="start" fill="#00665C">←  TS_VALID</text>
+<text x="1069" y="773" font-family="Arial, sans-serif" font-size="17" font-weight="500" text-anchor="end" fill="#00665C">RB10   ·   560 Ω</text>
+<rect x="684" y="784" width="400" height="28" rx="5" fill="#E1F4EE"/>
+<rect x="643" y="797" width="46" height="2" rx="0" fill="#00665C"/>
+<circle cx="643" cy="798" r="9" fill="#F5D396"/>
+<circle cx="643" cy="798" r="4" fill="#142D44"/>
+<text x="715" y="805" font-family="Arial, sans-serif" font-size="19" font-weight="700" text-anchor="middle" fill="#00665C">49</text>
+<text x="764" y="805" font-family="Arial, sans-serif" font-size="19" font-weight="700" text-anchor="start" fill="#00665C">←  TS_SYNC</text>
+<text x="1069" y="805" font-family="Arial, sans-serif" font-size="17" font-weight="500" text-anchor="end" fill="#00665C">RB11   ·   560 Ω</text>
+<rect x="643" y="829" width="46" height="2" rx="0" fill="#9EADB8"/>
+<circle cx="643" cy="830" r="9" fill="#ADC0C9"/>
+<circle cx="643" cy="830" r="4" fill="#142D44"/>
+<text x="715" y="837" font-family="Arial, sans-serif" font-size="19" font-weight="400" text-anchor="middle" fill="#6A7D8A">31</text>
+<rect x="643" y="861" width="46" height="2" rx="0" fill="#9EADB8"/>
+<circle cx="643" cy="862" r="9" fill="#ADC0C9"/>
+<circle cx="643" cy="862" r="4" fill="#142D44"/>
+<text x="715" y="869" font-family="Arial, sans-serif" font-size="19" font-weight="400" text-anchor="middle" fill="#6A7D8A">32</text>
+<rect x="643" y="893" width="46" height="2" rx="0" fill="#9EADB8"/>
+<circle cx="643" cy="894" r="9" fill="#ADC0C9"/>
+<circle cx="643" cy="894" r="4" fill="#142D44"/>
+<text x="715" y="901" font-family="Arial, sans-serif" font-size="17" font-weight="700" text-anchor="middle" fill="#132f48">GND</text>
+<rect x="643" y="925" width="46" height="2" rx="0" fill="#9EADB8"/>
+<circle cx="643" cy="926" r="9" fill="#ADC0C9"/>
+<circle cx="643" cy="926" r="4" fill="#142D44"/>
+<text x="715" y="933" font-family="Arial, sans-serif" font-size="17" font-weight="700" text-anchor="middle" fill="#132f48">3V3</text>
+<text x="36" y="763" font-family="Arial, sans-serif" font-size="20" font-weight="700" text-anchor="start" fill="#132f48">Signal direction</text>
+<text x="36" y="794" font-family="Arial, sans-serif" font-size="18" font-weight="500" text-anchor="start" fill="#506678">Arrows show signal flow relative to the FPGA.</text>
+<text x="36" y="825" font-family="Arial, sans-serif" font-size="18" font-weight="500" text-anchor="start" fill="#506678"># denotes an active-low signal.</text>
+<text x="36" y="874" font-family="Arial, sans-serif" font-size="20" font-weight="700" text-anchor="start" fill="#132f48">On-board connections</text>
+<text x="36" y="904" font-family="Arial, sans-serif" font-size="18" font-weight="500" text-anchor="start" fill="#506678">27 MHz oscillator     Pin 52</text>
+<text x="36" y="934" font-family="Arial, sans-serif" font-size="18" font-weight="500" text-anchor="start" fill="#506678">LED 0–5     Pins 10, 11, 13, 14, 15, 16</text>
+<rect x="36" y="1010" width="1048" height="2" rx="0" fill="#132f48"/>
+<text x="36" y="1046" font-family="Arial, sans-serif" font-size="22" font-weight="700" text-anchor="start" fill="#132f48">TS inputs use LVCMOS33 with internal pull-ups.</text>
+<text x="36" y="1081" font-family="Arial, sans-serif" font-size="20" font-weight="500" text-anchor="start" fill="#506678">RB1–RB11 connect the eleven TS lines to ground. RA1–RA11 are in series with the FIFO signals.</text>
+<text x="36" y="1119" font-family="Arial, sans-serif" font-size="17" font-weight="500" text-anchor="start" fill="#506678">Gray pins are outside the receiver signal map.   ·   Header order from Sipeed   /   Assignments from pins.cst</text>
+</svg>
