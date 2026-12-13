@@ -2,30 +2,30 @@
 IO_LOC "clk_27m" 52;
 IO_PORT "clk_27m" IO_TYPE=LVCMOS33 PULL_MODE=UP;
 
-# Sony tuner -> Tang Nano 9K
+# Tuner / Demodulator -> Tang Nano 9K
 IO_LOC "tuner_ts_data[0]" 70;
-IO_PORT "tuner_ts_data[0]" IO_TYPE=LVTTL33 PULL_MODE=UP ;
+IO_PORT "tuner_ts_data[0]" IO_TYPE=LVCMOS33 PULL_MODE=UP ;
 IO_LOC "tuner_ts_data[1]" 71;
-IO_PORT "tuner_ts_data[1]" IO_TYPE=LVTTL33 PULL_MODE=UP ;
+IO_PORT "tuner_ts_data[1]" IO_TYPE=LVCMOS33 PULL_MODE=UP ;
 IO_LOC "tuner_ts_data[2]" 72;
-IO_PORT "tuner_ts_data[2]" IO_TYPE=LVTTL33 PULL_MODE=UP ;
+IO_PORT "tuner_ts_data[2]" IO_TYPE=LVCMOS33 PULL_MODE=UP ;
 IO_LOC "tuner_ts_data[3]" 73;
-IO_PORT "tuner_ts_data[3]" IO_TYPE=LVTTL33 PULL_MODE=UP ;
+IO_PORT "tuner_ts_data[3]" IO_TYPE=LVCMOS33 PULL_MODE=UP ;
 IO_LOC "tuner_ts_data[4]" 74;
-IO_PORT "tuner_ts_data[4]" IO_TYPE=LVTTL33 PULL_MODE=UP ;
+IO_PORT "tuner_ts_data[4]" IO_TYPE=LVCMOS33 PULL_MODE=UP ;
 IO_LOC "tuner_ts_data[5]" 75;
-IO_PORT "tuner_ts_data[5]" IO_TYPE=LVTTL33 PULL_MODE=UP ;
+IO_PORT "tuner_ts_data[5]" IO_TYPE=LVCMOS33 PULL_MODE=UP ;
 IO_LOC "tuner_ts_data[6]" 76;
-IO_PORT "tuner_ts_data[6]" IO_TYPE=LVTTL33 PULL_MODE=UP ;
+IO_PORT "tuner_ts_data[6]" IO_TYPE=LVCMOS33 PULL_MODE=UP ;
 IO_LOC "tuner_ts_data[7]" 77;
-IO_PORT "tuner_ts_data[7]" IO_TYPE=LVTTL33 PULL_MODE=UP ;
+IO_PORT "tuner_ts_data[7]" IO_TYPE=LVCMOS33 PULL_MODE=UP ;
 
 IO_LOC "tuner_ts_clk" 63;
-IO_PORT "tuner_ts_clk" IO_TYPE=LVTTL33 PULL_MODE=UP ;
+IO_PORT "tuner_ts_clk" IO_TYPE=LVCMOS33 PULL_MODE=UP ;
 IO_LOC "tuner_ts_valid" 48;
-IO_PORT "tuner_ts_valid" IO_TYPE=LVTTL33 PULL_MODE=UP ;
+IO_PORT "tuner_ts_valid" IO_TYPE=LVCMOS33 PULL_MODE=UP ;
 IO_LOC "tuner_ts_sync" 49;
-IO_PORT "tuner_ts_sync" IO_TYPE=LVTTL33 PULL_MODE=UP ;
+IO_PORT "tuner_ts_sync" IO_TYPE=LVCMOS33 PULL_MODE=UP ;
 
 # Tang Nano 9K -> FT2232HL channel A
 IO_LOC "ft_data[0]" 38;
