@@ -71,6 +71,8 @@ On the PC, the analyzer looks for four consecutive sync bytes spaced 204 bytes a
 
 ## Receiver schematic
 
+![Schematic](PC_Captura_USB/capturas/SCH_Receiver_FPGA-USB_2026-12-13.png)
+
 The tuner feeds eight data lines, clock, valid and sync into the Tang Nano 9K. Each input has a 560 Ω pull-down resistor (RB1–RB11). On channel A, each data and control line passes through a 33 Ω series resistor (RA1–RA11). The FT2232HL drives CLKOUT and TXE#. The FPGA drives D0–D7 and WR#.
 
 [A4 landscape PDF](Scheme/SCH_Receiver_FPGA-USB_2026-12-13.pdf) · [EasyEDA Pro sources](Scheme/)
