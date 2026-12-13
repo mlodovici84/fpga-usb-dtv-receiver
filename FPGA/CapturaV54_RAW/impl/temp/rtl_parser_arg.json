@@ -1,0 +1,21 @@
+{
+ "Device" : "GW1NR-9C",
+ "Files" : [
+  {
+   "Path" : "D:/Marcelo/Mestrado/FPGA/CapturaV54_RAW/src/uart_tx.v",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "D:/Marcelo/Mestrado/FPGA/CapturaV54_RAW/src/top_raw.v",
+   "Type" : "verilog"
+  }
+ ],
+ "IncludePath" : [
+
+ ],
+ "LoopLimit" : 2000,
+ "ResultFile" : "D:/Marcelo/Mestrado/FPGA/CapturaV54_RAW/impl/temp/rtl_parser.result",
+ "Top" : "",
+ "VerilogStd" : "verilog_2001",
+ "VhdlStd" : "vhdl_93"
+}

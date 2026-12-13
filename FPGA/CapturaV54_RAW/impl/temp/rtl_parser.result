@@ -1,0 +1,20 @@
+[
+ {
+  "InstFile" : "D:/Marcelo/Mestrado/FPGA/CapturaV54_RAW/src/top_raw.v",
+  "InstLine" : 5,
+  "InstName" : "top",
+  "ModuleFile" : "D:/Marcelo/Mestrado/FPGA/CapturaV54_RAW/src/top_raw.v",
+  "ModuleLine" : 5,
+  "ModuleName" : "top",
+  "SubInsts" : [
+   {
+    "InstFile" : "D:/Marcelo/Mestrado/FPGA/CapturaV54_RAW/src/top_raw.v",
+    "InstLine" : 166,
+    "InstName" : "uart",
+    "ModuleFile" : "D:/Marcelo/Mestrado/FPGA/CapturaV54_RAW/src/uart_tx.v",
+    "ModuleLine" : 1,
+    "ModuleName" : "uart_tx_8n1"
+   }
+  ]
+ }
+]
