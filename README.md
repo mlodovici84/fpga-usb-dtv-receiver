@@ -1,49 +1,112 @@
-# Receiver hardware
+# FPGA-Based USB Digital Terrestrial Television Receiver
 
-[Project overview](../../README.md) · [Receiver schematic](../../Scheme/SCH_Receiver_FPGA-USB_2026-12-13.pdf) · [Pinout diagram](tang-nano-9k.svg)
+![FPGA](https://img.shields.io/badge/FPGA-Tang_Nano_9K-blue)
+![HDL](https://img.shields.io/badge/HDL-Verilog-orange)
+![Python](https://img.shields.io/badge/Python-3-blue)
+![Status](https://img.shields.io/badge/Status-Experimental-yellow)
 
-## Connected receiver
+This prototype captures the parallel output of a digital TV tuner and transfers raw bytes to a PC over USB. The included Python software records the stream and checks the integrity of 204-byte transport packets (TS204). You can reproduce the sample analysis without the receiver hardware.
 
-![Powered receiver with the Tang Nano 9K, USB interface board and serial adapter](receiver-assembly.jpg)
+**Author** Marcelo Lodovici · **Advisor** Prof. Dr. Cristiano Akamine<br>
+Master’s dissertation in Electrical Engineering, Mackenzie Presbyterian University, São Paulo, Brazil
 
-The USB interface is installed on the carrier. The illuminated LEDs are on the Tang Nano 9K. This photograph is rotated 180° relative to the pinout diagram, with the FPGA board’s USB-C connector at the bottom.
+[Try the sample](#try-the-sample) · [Experimental results](#experimental-results) · [System architecture](#system-architecture) · [Receiver schematic](#receiver-schematic) · [Live capture](#live-capture)
 
-## Test bench
+## Try the sample
 
-![Indoor antenna above the laptop, with the receiver on the right and a USB hub on the left](test-bench.jpg)
+From the repository root, run the following commands with Python 3. Only NumPy is required for this example.
 
-The antenna feeds the tuner / demodulator at the right of the laptop. The PC records the transport stream over USB and can read FIFO telemetry through a separate serial connection.
+```powershell
+cd PC_Captura_USB
+python -m pip install numpy
+python -c "from analise import analisar; print(list(analisar('capturas/RAW_V54_20261213_103256.bin'))[-1])"
+```
 
-## Wiring table
+The analyzer returns cumulative measurements for each block. The last record contains the totals for the file. Compare the fields below with the [recorded measurements](PC_Captura_USB/capturas/RAW_V54_20261213_103256.bin.json).
 
-Pin numbers refer to the GW1NR-9C package. Directions are relative to the FPGA. The # suffix marks active-low signals. All modules share ground.
+## Experimental results
 
-| Signal | FPGA pin | Direction | Other endpoint | Resistor |
-| --- | ---: | --- | --- | --- |
-| `tuner_ts_data[0]` | 70 | In | Tuner / Demodulator TS0 | RB1 · 560 Ω to ground |
-| `tuner_ts_data[1]` | 71 | In | Tuner / Demodulator TS1 | RB2 · 560 Ω to ground |
-| `tuner_ts_data[2]` | 72 | In | Tuner / Demodulator TS2 | RB3 · 560 Ω to ground |
-| `tuner_ts_data[3]` | 73 | In | Tuner / Demodulator TS3 | RB4 · 560 Ω to ground |
-| `tuner_ts_data[4]` | 74 | In | Tuner / Demodulator TS4 | RB5 · 560 Ω to ground |
-| `tuner_ts_data[5]` | 75 | In | Tuner / Demodulator TS5 | RB6 · 560 Ω to ground |
-| `tuner_ts_data[6]` | 76 | In | Tuner / Demodulator TS6 | RB7 · 560 Ω to ground |
-| `tuner_ts_data[7]` | 77 | In | Tuner / Demodulator TS7 | RB8 · 560 Ω to ground |
-| `tuner_ts_clk` | 63 | In | Tuner / Demodulator CLK | RB9 · 560 Ω to ground |
-| `tuner_ts_valid` | 48 | In | Tuner / Demodulator VAL | RB10 · 560 Ω to ground |
-| `tuner_ts_sync` | 49 | In | Tuner / Demodulator SYN | RB11 · 560 Ω to ground |
-| `ft_data[0]` | 38 | Out | FT2232HL ADBUS0 | RA1 · 33 Ω in series |
-| `ft_data[1]` | 37 | Out | FT2232HL ADBUS1 | RA2 · 33 Ω in series |
-| `ft_data[2]` | 36 | Out | FT2232HL ADBUS2 | RA3 · 33 Ω in series |
-| `ft_data[3]` | 39 | Out | FT2232HL ADBUS3 | RA4 · 33 Ω in series |
-| `ft_data[4]` | 25 | Out | FT2232HL ADBUS4 | RA5 · 33 Ω in series |
-| `ft_data[5]` | 26 | Out | FT2232HL ADBUS5 | RA6 · 33 Ω in series |
-| `ft_data[6]` | 27 | Out | FT2232HL ADBUS6 | RA7 · 33 Ω in series |
-| `ft_data[7]` | 28 | Out | FT2232HL ADBUS7 | RA8 · 33 Ω in series |
-| `ft_clk` | 35 | In | FT2232HL ACBUS5 / CLKOUT | RA9 · 33 Ω in series |
-| `ft_txe_n` | 29 | In | FT2232HL ACBUS1 / TXE# | RA10 · 33 Ω in series |
-| `ft_wr_n` | 40 | Out | FT2232HL ACBUS3 / WR# | RA11 · 33 Ω in series |
-| `uart_tx` | 41 | Out | FT232 RXD, 115200 baud, 8N1 | Direct |
+The [sample capture](PC_Captura_USB/capturas/RAW_V54_20261213_103256.bin) was recorded on December 13, 2026. These measurements describe one five-second run.
 
-The on-board 27 MHz oscillator connects to pin 52. LEDs 0–5 connect to pins 10, 11, 13, 14, 15 and 16 respectively. They use LVCMOS18 and are active low.
+| Acquisition metric | Recorded value |
+| --- | ---: |
+| Elapsed time | 5.0006 s |
+| Bytes received over USB | 20,497,920 |
+| Bytes written to disk | 20,497,920 |
+| Mean throughput | 4.099 MB/s (32.79 Mbit/s) |
+| Highest FIFO occupancy reported over UART | 166 bytes |
+| FIFO losses reported over UART | 0 bytes |
 
-The [project pinout](tang-nano-9k.svg) follows the [Sipeed header layout](https://wiki.sipeed.com/hardware/zh/tang/Tang-Nano-9K/assets/clip_image010.webp) and the [V54 pin constraints](../../FPGA/CapturaV54_RAW/src/pins.cst).
+| TS204 analysis | Python field | Reproduced value |
+| --- | --- | ---: |
+| Synchronized packets | `sincronizados` | 100,442 |
+| Null packets (PID 0x1FFF) | `nulos` | 59,953 |
+| Non-null packets checked | `total` | 40,489 |
+| Packets with at least one nonzero RS syndrome | `erros` | 482 |
+| Percentage of non-null packets flagged | `percentual_rs` | 1.1904% |
+| Continuity counter anomalies on PID 0x0111 | `cc` | 17 |
+
+The PC saved every byte it received, and the FIFO telemetry reported no losses. The packet checks still detected anomalies. These measurements alone cannot identify where the anomalies originated.
+
+![Capture dashboard showing the recorded V54 run](PC_Captura_USB/capturas/RAW_V54_20261213_103256.bin.png)
+
+## System architecture
+
+```mermaid
+flowchart TD
+    A[Digital TV tuner] -->|8-bit parallel bus and TS clock| B[FPGA sampler]
+    subgraph FPGA [Tang Nano 9K]
+        B --> C[16 KiB circular FIFO]
+        C --> D[FT245 write controller]
+        C --> E[UART diagnostics]
+    end
+    D -->|Synchronous FIFO| F[FT2232HL channel A]
+    F -->|USB 2.0 High-Speed| G[Python capture and analysis]
+    E -->|Optional serial link| G
+```
+
+The V54 RAW design samples the tuner bus with the 60 MHz clock supplied by the FT2232HL. Each detected rising edge of the tuner clock requests one byte. The FPGA samples TSVALID and TSSYNC alongside the data but does not use them to filter the raw stream. The FIFO buffers bytes while the USB interface is busy.
+
+On the PC, the analyzer looks for four consecutive sync bytes spaced 204 bytes apart. Each packet contains 188 transport bytes and 16 parity bytes. The software checks Reed–Solomon RS(204,188) syndromes for non-null packets without correcting the recorded data. The continuity check targets PID `0x0111`, which may differ across services.
+
+## Receiver schematic
+
+![Schematic](Scheme/SCH_Receiver_FPGA-USB_2026-12-13.png)
+
+The tuner feeds eight data lines, clock, valid and sync into the Tang Nano 9K. Each input has a 560 Ω pull-down resistor (RB1–RB11). On channel A, each data and control line passes through a 33 Ω series resistor (RA1–RA11). The FT2232HL drives CLKOUT and TXE#. The FPGA drives D0–D7 and WR#.
+
+[A4 landscape PDF](Scheme/SCH_Receiver_FPGA-USB_2026-12-13.pdf) · [EasyEDA Pro sources](Scheme/)
+
+Open the .eprj3 file in the folder with EasyEDA Pro 4.1. 
+
+## Live capture
+
+1. Use a Tang Nano 9K, an FT2232HL configured for FT245 synchronous FIFO operation on channel A, and a tuner with a compatible parallel output. Check the [pin assignments](FPGA/CapturaV54_RAW/src/pins.cst) against your wiring.
+2. Open [CapturaRAW.gprj](FPGA/CapturaV54_RAW/CapturaRAW.gprj) in GOWIN EDA, build the project with top module `top`, and program the FPGA. The project targets the GW1NR-9C.
+3. Install the FTDI D2XX driver on the Windows host. From the `PC_Captura_USB` directory, install the [Python dependencies](PC_Captura_USB/requirements.txt) and list connected interfaces.
+
+```powershell
+python -m pip install -r requirements.txt
+python captura.py --list
+```
+
+For the graphical interface, run `python interface.py` or double-click `Abrir_Interface.bat`.
+
+For a five-second command-line capture, replace `FT2232HLA` with the channel A serial number reported above. Choose a new output filename for each run.
+
+```powershell
+python captura.py --serial FT2232HLA --seconds 5 --output sample.bin --rs --cc
+```
+
+Add `--uart-port COM6` with the appropriate port to record FIFO telemetry. The flags `--rs` and `--cc` enable live packet checks. The binary file preserves the raw bytes.
+
+## Source files
+
+| File | Purpose |
+| --- | --- |
+| [top_raw.v](FPGA/CapturaV54_RAW/src/top_raw.v) | Input sampling, FIFO control and FT245 writes |
+| [uart_tx.v](FPGA/CapturaV54_RAW/src/uart_tx.v) | Serial telemetry transmitter |
+| [raw.sdc](FPGA/CapturaV54_RAW/src/raw.sdc) | Timing constraints for the RAW project |
+| [captura.py](PC_Captura_USB/captura.py) | USB acquisition, recording and telemetry |
+| [analise.py](PC_Captura_USB/analise.py) | TS204 synchronization, syndrome and continuity checks |
+| [interface.py](PC_Captura_USB/interface.py) | Graphical capture and analysis interface |
