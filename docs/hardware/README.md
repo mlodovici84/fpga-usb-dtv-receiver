@@ -6,7 +6,7 @@
 
 ![Powered receiver with the Tang Nano 9K, USB interface board and serial adapter](receiver-assembly.jpg)
 
-The USB interface is installed on the carrier. The illuminated LEDs are on the Tang Nano 9K. This photograph is rotated 180° relative to the pinout diagram, with the FPGA board’s USB-C connector at the bottom.
+The USB interface is installed on the carrier. The illuminated LEDs are on the Tang Nano 9K. 
 
 ## Test bench
 
