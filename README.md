@@ -77,7 +77,7 @@ The tuner feeds eight data lines, clock, valid and sync into the Tang Nano 9K. E
 
 [A4 landscape PDF](Scheme/SCH_Receiver_FPGA-USB_2026-12-13.pdf) · [EasyEDA Pro sources](Scheme/)
 
-Open the .eprj3 file in the folder with EasyEDA Pro 4.1. Keep the sch subfolder beside the project file. 
+Open the .eprj3 file in the folder with EasyEDA Pro 4.1. 
 
 ## Live capture
 
