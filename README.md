@@ -50,6 +50,18 @@ The PC saved every byte it received, and the FIFO telemetry reported no losses. 
 
 ![Capture dashboard showing the recorded V54 run](PC_Captura_USB/capturas/RAW_V54_20261213_103256.bin.png)
 
+## Connected receiver
+
+![Powered receiver with the Tang Nano 9K, USB interface board and serial adapter](receiver-assembly.jpg)
+
+The USB interface is installed on the carrier. The illuminated LEDs are on the Tang Nano 9K. 
+
+## Test bench
+
+![Indoor antenna above the laptop, with the receiver on the right and a USB hub on the left](test-bench.jpg)
+
+The antenna feeds the tuner / demodulator at the right of the laptop. The PC records the transport stream over USB and can read FIFO telemetry through a separate serial connection.
+
 ## System architecture
 
 ```mermaid
