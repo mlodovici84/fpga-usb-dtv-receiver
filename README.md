@@ -10,7 +10,7 @@ This prototype captures the parallel output of a digital TV tuner and transfers 
 **Author** Marcelo Lodovici · **Advisor** Prof. Dr. Cristiano Akamine<br>
 Master’s dissertation in Electrical Engineering, Mackenzie Presbyterian University, São Paulo, Brazil
 
-[Try the sample](#try-the-sample) · [Experimental results](#experimental-results) · [System architecture](#system-architecture) · [Live capture](#live-capture)
+[Try the sample](#try-the-sample) · [Experimental results](#experimental-results) · [System architecture](#system-architecture) · [Receiver schematic](#receiver-schematic) · [Live capture](#live-capture)
 
 ## Try the sample
 
@@ -68,6 +68,14 @@ flowchart TD
 The V54 RAW design samples the tuner bus with the 60 MHz clock supplied by the FT2232HL. Each detected rising edge of the tuner clock requests one byte. The FPGA samples TSVALID and TSSYNC alongside the data but does not use them to filter the raw stream. The FIFO buffers bytes while the USB interface is busy.
 
 On the PC, the analyzer looks for four consecutive sync bytes spaced 204 bytes apart. Each packet contains 188 transport bytes and 16 parity bytes. The software checks Reed–Solomon RS(204,188) syndromes for non-null packets without correcting the recorded data. The continuity check targets PID `0x0111`, which may differ across services.
+
+## Receiver schematic
+
+The tuner feeds eight data lines, clock, valid and sync into the Tang Nano 9K. Each input has a 560 Ω pull-down resistor (RB1–RB11). On channel A, each data and control line passes through a 33 Ω series resistor (RA1–RA11). The FT2232HL drives CLKOUT and TXE#. The FPGA drives D0–D7 and WR#.
+
+[A4 landscape PDF](Scheme/SCH_Receiver_FPGA-USB_2026-12-13.pdf) · [EasyEDA Pro sources](Scheme/)
+
+Open the .eprj3 file in the landscape or portrait folder with EasyEDA Pro 4.1. Keep the sch subfolder beside the project file. The two drawings show the same signal connections. The drawings omit power distribution and USB circuitry.
 
 ## Live capture
 
