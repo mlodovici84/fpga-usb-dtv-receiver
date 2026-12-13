@@ -1,0 +1,303 @@
+{
+  "file": "D:\\Marcelo\\Mestrado\\Trabalho\\V54_PC_Captura_USB\\capturas\\RAW_V54_20261213_103256.bin",
+  "elapsed_s": 5.000553599995328,
+  "usb_bytes": 20497920,
+  "saved_bytes": 20497920,
+  "mean_MB_s": 4.099130144314252,
+  "stopped_by_user": false,
+  "completed": true,
+  "errors": [],
+  "warnings": [],
+  "uart": [
+    {
+      "t_s": 0.145,
+      "used": 1,
+      "peak": 124,
+      "lost": 0,
+      "delta": 0
+    },
+    {
+      "t_s": 0.43,
+      "used": 0,
+      "peak": 87,
+      "lost": 0,
+      "delta": 0
+    },
+    {
+      "t_s": 0.94,
+      "used": 0,
+      "peak": 1,
+      "lost": 0,
+      "delta": 0
+    },
+    {
+      "t_s": 1.434,
+      "used": 0,
+      "peak": 146,
+      "lost": 0,
+      "delta": 0
+    },
+    {
+      "t_s": 1.93,
+      "used": 1,
+      "peak": 121,
+      "lost": 0,
+      "delta": 0
+    },
+    {
+      "t_s": 2.438,
+      "used": 0,
+      "peak": 1,
+      "lost": 0,
+      "delta": 0
+    },
+    {
+      "t_s": 2.934,
+      "used": 0,
+      "peak": 166,
+      "lost": 0,
+      "delta": 0
+    },
+    {
+      "t_s": 3.429,
+      "used": 0,
+      "peak": 1,
+      "lost": 0,
+      "delta": 0
+    },
+    {
+      "t_s": 3.937,
+      "used": 0,
+      "peak": 73,
+      "lost": 0,
+      "delta": 0
+    },
+    {
+      "t_s": 4.431,
+      "used": 0,
+      "peak": 45,
+      "lost": 0,
+      "delta": 0
+    },
+    {
+      "t_s": 4.943,
+      "used": 0,
+      "peak": 1,
+      "lost": 0,
+      "delta": 0
+    }
+  ],
+  "usb_samples": [
+    {
+      "seconds": 0.5011411999876145,
+      "received": 2219520,
+      "MB_s": 4.42893140706622
+    },
+    {
+      "seconds": 1.0025330999924336,
+      "received": 4243200,
+      "MB_s": 4.036124237309278
+    },
+    {
+      "seconds": 1.5042173999827355,
+      "received": 6332160,
+      "MB_s": 4.163893508408338
+    },
+    {
+      "seconds": 2.0055067999928724,
+      "received": 8355840,
+      "MB_s": 4.036949514510137
+    },
+    {
+      "seconds": 2.5072637999837752,
+      "received": 10379520,
+      "MB_s": 4.033187379621392
+    },
+    {
+      "seconds": 3.0081648999766912,
+      "received": 12403200,
+      "MB_s": 4.040078969737978
+    },
+    {
+      "seconds": 3.50949829997262,
+      "received": 14492160,
+      "MB_s": 4.166807956575334
+    },
+    {
+      "seconds": 4.010016699990956,
+      "received": 16515840,
+      "MB_s": 4.043168043224512
+    },
+    {
+      "seconds": 4.510518499999307,
+      "received": 18539520,
+      "MB_s": 4.043302141902855
+    },
+    {
+      "seconds": 5.000553599995328,
+      "received": 20497920,
+      "MB_s": 3.996448417707021
+    }
+  ],
+  "uart_lost_delta": 0,
+  "ts204_windows": [
+    {
+      "pos": 2040000,
+      "end": 2040000,
+      "total": 4025,
+      "nulos": 5972,
+      "sincronizados": 9997,
+      "percentual_rs": 1.0434782608695652,
+      "erros": 42,
+      "cc": 3,
+      "bloco": 4025,
+      "falhas": 42
+    },
+    {
+      "pos": 2219520,
+      "end": 2219520,
+      "total": 4382,
+      "nulos": 6494,
+      "sincronizados": 10876,
+      "percentual_rs": 1.0497489730716567,
+      "erros": 46,
+      "cc": 3,
+      "bloco": 357,
+      "falhas": 4
+    },
+    {
+      "pos": 4243200,
+      "end": 4243200,
+      "total": 8332,
+      "nulos": 12460,
+      "sincronizados": 20792,
+      "percentual_rs": 1.3322131541046567,
+      "erros": 111,
+      "cc": 3,
+      "bloco": 3950,
+      "falhas": 65
+    },
+    {
+      "pos": 6283200,
+      "end": 6283200,
+      "total": 12375,
+      "nulos": 18417,
+      "sincronizados": 30792,
+      "percentual_rs": 1.187878787878788,
+      "erros": 147,
+      "cc": 5,
+      "bloco": 4043,
+      "falhas": 36
+    },
+    {
+      "pos": 6332160,
+      "end": 6332160,
+      "total": 12471,
+      "nulos": 18561,
+      "sincronizados": 31032,
+      "percentual_rs": 1.1867532675807875,
+      "erros": 148,
+      "cc": 5,
+      "bloco": 96,
+      "falhas": 1
+    },
+    {
+      "pos": 8355840,
+      "end": 8355840,
+      "total": 16491,
+      "nulos": 24460,
+      "sincronizados": 40951,
+      "percentual_rs": 1.1157601115760112,
+      "erros": 184,
+      "cc": 5,
+      "bloco": 4020,
+      "falhas": 36
+    },
+    {
+      "pos": 10379520,
+      "end": 10379520,
+      "total": 20487,
+      "nulos": 30377,
+      "sincronizados": 50864,
+      "percentual_rs": 1.1519500170840045,
+      "erros": 236,
+      "cc": 7,
+      "bloco": 3996,
+      "falhas": 52
+    },
+    {
+      "pos": 12403200,
+      "end": 12403200,
+      "total": 24458,
+      "nulos": 36320,
+      "sincronizados": 60778,
+      "percentual_rs": 1.1857061084307794,
+      "erros": 290,
+      "cc": 11,
+      "bloco": 3971,
+      "falhas": 54
+    },
+    {
+      "pos": 14443200,
+      "end": 14443200,
+      "total": 28494,
+      "nulos": 42282,
+      "sincronizados": 70776,
+      "percentual_rs": 1.189724152453148,
+      "erros": 339,
+      "cc": 12,
+      "bloco": 4036,
+      "falhas": 49
+    },
+    {
+      "pos": 14492160,
+      "end": 14492160,
+      "total": 28590,
+      "nulos": 42425,
+      "sincronizados": 71015,
+      "percentual_rs": 1.1892270024484086,
+      "erros": 340,
+      "cc": 12,
+      "bloco": 96,
+      "falhas": 1
+    },
+    {
+      "pos": 16515840,
+      "end": 16515840,
+      "total": 32597,
+      "nulos": 48334,
+      "sincronizados": 80931,
+      "percentual_rs": 1.1841580513544192,
+      "erros": 386,
+      "cc": 15,
+      "bloco": 4007,
+      "falhas": 46
+    },
+    {
+      "pos": 18539520,
+      "end": 18539520,
+      "total": 36601,
+      "nulos": 54246,
+      "sincronizados": 90847,
+      "percentual_rs": 1.177563454550422,
+      "erros": 431,
+      "cc": 17,
+      "bloco": 4004,
+      "falhas": 45
+    },
+    {
+      "pos": 20497920,
+      "end": 20497920,
+      "total": 40489,
+      "nulos": 59953,
+      "sincronizados": 100442,
+      "percentual_rs": 1.1904467880164984,
+      "erros": 482,
+      "cc": 17,
+      "bloco": 3888,
+      "falhas": 51
+    }
+  ],
+  "rs_enabled": true,
+  "cc_enabled": true
+}

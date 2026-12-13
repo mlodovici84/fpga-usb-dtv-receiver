@@ -1,0 +1,3 @@
+ftd2xx
+pyserial
+numpy
