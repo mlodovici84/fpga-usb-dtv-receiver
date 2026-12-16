@@ -1,0 +1,13 @@
+{
+  "data": "2026-12-14T20:06:41.198360-03:00",
+  "serial": "FT2232HLA",
+  "alvo_MB_s": 15,
+  "aprovado": true,
+  "primeiro": 228581304,
+  "bytes_validados": 911015936,
+  "segundos": 61.00357929999882,
+  "media_MB_s": 14.933811203435692,
+  "ultimo": 456335287,
+  "sequencia_ok": true,
+  "taxa_ok": true
+}
