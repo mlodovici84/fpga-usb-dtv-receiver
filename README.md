@@ -18,7 +18,6 @@ Master’s dissertation in Electrical Engineering, Mackenzie Presbyterian Univer
 |---|---|---|
 | Reproduce the ISDB-Tb sample analysis | [V54 FPGA](FPGA/CapturaV54_RAW/src/) and [PC analyzer](PC_Captura_USB/analise.py) | The archived capture and measurements below belong to V54. |
 | Review the reduced acquisition path | [V56 R2 project](FPGA/CapturaV56_RAW_MVP_R2/) and [RTL diagram](FPGA/CapturaV56_RAW_MVP_R2/rtl-top.pdf) | This variant removes UART, LEDs, TS_VALID and TS_SYNC. It has no loss counter. |
-| Verify the FPGA <-> USB connection without receiver board | [USB test](PC_Captura_USB/teste_usb.py) |  |
 
 The scope is raw parallel acquisition and TS204 analysis. 
 
