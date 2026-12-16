@@ -14,7 +14,7 @@ The table reproduces the three runs selected in the original bench README for De
 | [20:05:24](resultados/USB15_20261214_200524_746862.json) | 15 | 61.004 | 912,457,728 | 14.95724 | −0.285% | 0 |
 | [20:06:41](resultados/USB15_20261214_200641_198360.json) | 15 | 61.004 | 911,015,936 | 14.93381 | −0.441% | 0 |
 
-The [validator](validar.py) requires at least 61 seconds of measurement, at least 60 seconds’ worth of bytes at the target rate, a mean within ±1% of that rate, and an uninterrupted sequence. It stops on the first mismatch or incomplete read and rejects a run that exceeds 70 seconds. The measured time includes reading and checking the stream on the PC.
+The [validator](validar.py) requires at least 61 seconds of measurement, at least 60 seconds’ worth of bytes at the target rate, a mean within ±1% of that rate, and an uninterrupted sequence. 
 
 ## How the test works
 
@@ -65,15 +65,3 @@ Use a Tang Nano 9K (GW1NR-LV9QN88PC6/I5) and FT2232HL channel A configured for s
 
 5. Check `sequencia_ok`, `taxa_ok` and `aprovado` in each new JSON file. All three must be true for a pass. Recalculate the mean as `bytes_validados / segundos / 1_000_000`. Reload the receiver image before resuming tuner acquisition.
 
-## Optional RTL simulation
-
-The [testbench](testes/tb.sv) inserts TXE# stalls and checks the accepted bytes and final count. Run these commands from `TesteUSB` with [Icarus Verilog 13.0](https://github.com/steveicarus/iverilog/releases/tag/v13_0) on PATH. The divider is the number of clock cycles per request.
-
-```powershell
-iverilog -g2012 -s tb -Ptb.DIV=15 -o usb4.vvp src/gerador.v testes/tb.sv
-if ($LASTEXITCODE -eq 0) { vvp usb4.vvp }
-iverilog -g2012 -s tb -Ptb.DIV=4 -o usb15.vvp src/gerador.v testes/tb.sv
-if ($LASTEXITCODE -eq 0) { vvp usb15.vvp }
-```
-
-The [offline Python verifier](testes/verificador.py) checks word alignment, counter wraparound, a 256-byte deletion, a repeated word and a single-bit error. Neither offline check measures physical USB throughput.
