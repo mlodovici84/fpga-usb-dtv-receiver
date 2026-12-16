@@ -11,8 +11,14 @@ from analise import analisar
 
 
 def testar():
-    # Repito o exemplo para cruzar limites de leitura do driver e do monitor.
-    exemplo = Path(__file__).with_name('exemplo.bin').read_bytes()
+    # Seleciona oito pacotes com paridade válida e dois nulos da amostra publicada.
+    amostra = Path(__file__).parent / 'capturas' / 'RAW_V54_20261213_103256.bin'
+    with amostra.open('rb') as arquivo:
+        arquivo.seek(173)  # Localiza o primeiro sincronismo desta captura específica.
+        pacotes = [arquivo.read(204) for _ in range(10)]
+    # Altera um bit de paridade em duas cópias para obter 2 erros em 10 não nulos.
+    corrompidos = [p[:-1] + bytes([p[-1] ^ 1]) for p in pacotes[:2]]
+    exemplo = b''.join(pacotes + corrompidos)
     original = bytes(16) + exemplo * 2000 + b'fim'
     placa = MagicMock()
     driver = MagicMock()

@@ -1,0 +1,16 @@
+# Generated projects and local preferences
+**/impl/
+**/compilado/
+**/OSC_Result/
+*.gprj.user
+*.vvp
+*.vcd
+*.fs
+*.log
+__pycache__/
+.venv/
+*.pyc
+*.bin
+*.bin.json
+*.zip
+/Scheme/

@@ -1,6 +1,8 @@
 # Receiver hardware
 
-[Project overview](../../README.md) · [Receiver schematic](../../Scheme/SCH_Receiver_FPGA-USB_2026-12-13.pdf) · [Pinout diagram](tang-nano-9k.svg)
+These connections document the V54 prototype. The 560 Ω resistors are an experimental configuration under review. V56 R2 uses only the tuner clock, eight tuner data lines and the FT245 interface. See the [V56 pin constraints](../../FPGA/CapturaV56_RAW_MVP_R2/src/pins.cst).
+
+[Project overview](../../README.md) · [Pinout diagram](tang-nano-9k.svg)
 
 ## Connected receiver
 
