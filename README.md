@@ -5,7 +5,7 @@
 ![Python](https://img.shields.io/badge/Python-3-blue)
 ![Status](https://img.shields.io/badge/Status-Experimental-yellow)
 
-This prototype captures the parallel output of a digital TV tuner and transfers raw bytes to a PC over USB. The included Python software records the stream and checks the integrity of 204-byte transport packets (TS204). You can reproduce the sample analysis without the receiver hardware.
+This prototype captures the parallel output of a digital TV tuner and transfers raw bytes to a PC over USB. The included Python software records the stream and checks the integrity of 204-byte transport packets (TS204). 
 
 **Author** Marcelo Lodovici · **Advisor** Prof. Dr. Cristiano Akamine<br>
 Master’s dissertation in Electrical Engineering, Mackenzie Presbyterian University, São Paulo, Brazil
