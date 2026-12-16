@@ -18,9 +18,9 @@ Master’s dissertation in Electrical Engineering, Mackenzie Presbyterian Univer
 |---|---|---|
 | Reproduce the ISDB-Tb sample analysis | [V54 FPGA](FPGA/CapturaV54_RAW/src/) and [PC analyzer](PC_Captura_USB/analise.py) | The archived capture and measurements below belong to V54. |
 | Review the reduced acquisition path | [V56 R2 project](FPGA/CapturaV56_RAW_MVP_R2/) and [RTL diagram](FPGA/CapturaV56_RAW_MVP_R2/rtl-top.pdf) | This variant removes UART, LEDs, TS_VALID and TS_SYNC. It has no loss counter. |
-| Verify the software without the board | [USB test](PC_Captura_USB/teste_usb.py) | Replays data with two deliberately corrupted parity bytes per 12-packet block. |
+| Verify the FPGA <-> USB connection without receiver board | [USB test](PC_Captura_USB/teste_usb.py) |  |
 
-The scope is raw parallel acquisition and TS204 analysis. The sample does not establish ATSC 3.0 ALP acquisition or decoding. The electrical schematic belongs in the dissertation appendix.
+The scope is raw parallel acquisition and TS204 analysis. 
 
 ## Tools and installation
 
@@ -30,22 +30,7 @@ The scope is raw parallel acquisition and TS204 analysis. The sample does not es
 | Python | [3.13.14](https://www.python.org/downloads/release/python-31314/) | Capture and offline analysis |
 | FTDI D2XX | [Windows driver](https://ftdichip.com/drivers/d2xx-drivers/) · local ftd2xx.dll 3.2.21.1 | Live USB access. The DLL version identifies the local library, not the driver package. |
 | Python packages | [ftd2xx 1.3.8](https://pypi.org/project/ftd2xx/1.3.8/), [NumPy 2.5.5](https://pypi.org/project/numpy/2.5.5/), [pySerial 3.5](https://pypi.org/project/pyserial/3.5/) | USB, packet checks and optional V54 telemetry |
-| Icarus Verilog | [13.0](https://github.com/steveicarus/iverilog/releases/tag/v13_0) | Optional RTL simulation with iverilog and vvp |
-| Git | [Git for Windows](https://git-scm.com/downloads/win) · local Git 2.56.0 | Clone and record the exact revision |
 
-From PowerShell, create an isolated Python environment. Keep the same terminal open. Run each following example from the repository root unless it specifies a different folder.
-
-```powershell
-git clone https://github.com/mlodovici84/fpga-usb-dtv-receiver.git
-cd fpga-usb-dtv-receiver
-git rev-parse HEAD
-python -m venv .venv
-.\.venv\Scripts\Activate.ps1
-python -m pip install numpy==2.5.5 pyserial==3.5 ftd2xx==1.3.8
-python PC_Captura_USB/teste_usb.py
-```
-
-The mock USB test checks 4,896,019 bytes, compares live and offline analysis, and checks manual stop and file protection. Its 20% error rate is intentional. Only NumPy is required for the recorded analysis below.
 
 ## V56 build and verification
 
@@ -54,7 +39,6 @@ The mock USB test checks 4,896,019 bytes, compares live and offline analysis, an
 3. Run **Place & Route** and inspect resource and timing reports under `impl/pnr`. Alternatively run `gw_sh build.tcl` from the V56 project directory with the GOWIN bin folder on PATH. For the V54 build use `gw_sh build_raw.tcl` from `FPGA/CapturaV54_RAW`.
 4. In GOWIN Programmer select the connected Tang Nano 9K, choose **SRAM Program** and load `impl/pnr/CapturaV56_RAW_MVP_R2.fs`. SRAM configuration is volatile. The FT2232HL must provide its synchronous FIFO clock during capture.
 
-The V56 R2 build report lists 65 logic resources, 70 registers and 8 BSRAM blocks. The 60 MHz clock met the specified constraints with reported Fmax 64.623 MHz. Static timing does not establish the external data-valid window.
 
 ### Trace one byte
 
@@ -74,18 +58,6 @@ All three modules run on **ft_clk at 60 MHz**. TS_CLK is an asynchronous input s
 * [FIFO](FPGA/CapturaV56_RAW_MVP_R2/src/fifo_sync.v) — the low 14 bits address RAM. Identical pointers mean empty. Equal addresses with opposite wrap bits mean full. A write attempted while full is lost, even if a read occurs on the same edge.
 * [FT245 controller](FPGA/CapturaV56_RAW_MVP_R2/src/ft245_tx.v) — LOAD waits for data, PREPARE registers the byte, ARM waits for TXE# low and SEND waits for acceptance. The four-cycle minimum gives a theoretical 15 MB/s ceiling before stalls.
 
-### Simulate the V56 data path
-
-Run the [self-checking testbench](FPGA/CapturaV56_RAW_MVP_R2/sim/tb_top.sv) outside the synthesis project. These commands assume Icarus is on PATH.
-
-```powershell
-Push-Location FPGA/CapturaV56_RAW_MVP_R2
-iverilog -g2012 -s tb_top -o tb.vvp sim/tb_top.sv src/top.v src/ts_sampler.v src/fifo_sync.v src/ft245_tx.v
-if ($LASTEXITCODE -eq 0) { vvp tb.vvp }
-Pop-Location
-```
-
-Expected output is `PASS: 47 48 49 4A`. The test changes data around N+1, holds TXE# high, stalls the first transfer and checks order and final empty status. This is a test procedure, not a reported simulation result. It cannot measure metastability, analog timing margins or full-buffer behavior.
 
 ### Capture and analyze V56 data
 
@@ -94,22 +66,10 @@ Use a tuner already configured for parallel output. Install D2XX and use the V54
 ```powershell
 python PC_Captura_USB/captura.py --list
 python FPGA/CapturaV56_RAW_MVP_R2/pc/captura.py --serial FT2232HLA --seconds 10 --output v56.bin
-python -c "import sys; sys.path.insert(0,'PC_Captura_USB'); from analise import analisar; print(list(analisar('v56.bin'))[-1])"
 ```
 
-Use the last command only for TS204 input. A nonempty file confirms receipt of bytes, not continuity. Record the commit, tuner configuration, board, clock frequency, capture time, and packet counts. Compare the same repeatable source across builds. For the 560 Ω investigation keep the tuner, probes and acquisition settings fixed and compare input levels, rise/fall times and clock-to-data timing with and without the resistors. No comparison result is claimed here.
+Use the last command only for TS204 input. A nonempty file confirms receipt of bytes, not continuity. 
 
-## Try the sample
-
-From the repository root, run the following commands with Python 3. Only NumPy is required for this example.
-
-```powershell
-cd PC_Captura_USB
-python -m pip install numpy
-python -c "from analise import analisar; print(list(analisar('capturas/RAW_V54_20261213_103256.bin'))[-1])"
-```
-
-The analyzer returns cumulative measurements for each block. The last record contains the totals for the file. Compare the fields below with the [recorded measurements](PC_Captura_USB/capturas/RAW_V54_20261213_103256.bin.json).
 
 ## Experimental results
 
